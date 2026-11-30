@@ -32,12 +32,3 @@ ULTRAKILLing in VR is now a thing.
 The only dependency it needs is a running BepInEx. No mod loaders no anything.
 
 And if you question yourself "will this VR mod go with my favorite baller or poop gun weapon mod?" - the answer is always **NO** unless there is a specific support plugin for it!
-
-## If you hate having too much money
-You can dump it on my head:
-
-XMR: 44iS3E6YhrqVbCegapmQjrZBTJ1YuCxvGLzNZnuTHMQr2vJqW579jeTiB5oFVEA6WhJ5quwkGE2RaGkt1HvvTKBsQ82ToDY
-
-TON: UQB9Yf4aiNaV2EFIfwgM-n2JUIz8nMiO83HWjbI6rC2R6PaZ
-
-ETH: 0xF49392e1593FB25b3ea347C9e498d530B4576E6a
